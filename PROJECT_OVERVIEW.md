@@ -1,6 +1,6 @@
 # NextJS Study Platform - Project Overview
 
-## 🎯 **Project Purpose**
+##  **Project Purpose**
 An interactive learning platform for NextJS concepts with live running implementations, comprehensive theory, and hands-on demos.
 
 ## 📁 **Project Structure**
@@ -34,7 +34,7 @@ nextjs-study-platform/
     └── globals.css              # Global CSS
 ```
 
-## 🔧 **Core Files Explained**
+##  **Core Files Explained**
 
 ### 1. **`data/topics.tsx`** - The Heart of the Platform
 **Purpose**: Contains all learning content, theory, code examples, and interactive demos.
@@ -108,7 +108,7 @@ const users = [
 ];
 ```
 
-## 📚 **Learning Topics Covered**
+##   **Learning Topics Covered**
 
 ### 1. **Next.js Features** (8 topics)
 - **Pages**: File-based routing system
@@ -171,7 +171,7 @@ const users = [
 - **Full Route Caching**: Complete page caching
 - **Request Memoization**: Duplicate request prevention
 
-## 🎮 **Interactive Features**
+##  **Interactive Features**
 
 ### **Live Demos**
 Each topic includes interactive components that demonstrate concepts:
@@ -188,7 +188,7 @@ Each topic includes interactive components that demonstrate concepts:
 - **Multiple Examples**: Both Pages Router and App Router
 - **Real-world Patterns**: Production-ready code
 
-## 🚀 **How to Use the Platform**
+##  **How to Use the Platform**
 
 ### **For Learners**:
 1. Navigate to any topic from the home page
@@ -209,7 +209,7 @@ Each topic includes interactive components that demonstrate concepts:
 3. Test API endpoint patterns
 4. Learn modern Next.js approaches
 
-## 🛠 **Technical Stack**
+##  **Technical Stack**
 
 - **Framework**: Next.js 15.5.3 (App Router)
 - **Language**: TypeScript
@@ -217,7 +217,7 @@ Each topic includes interactive components that demonstrate concepts:
 - **Runtime**: React 19.1.0
 - **Development**: ESLint, PostCSS
 
-## 📊 **Key Statistics**
+##  **Key Statistics**
 
 - **Total Topics**: 6 main categories
 - **Total Subtopics**: 30+ individual concepts
@@ -226,7 +226,7 @@ Each topic includes interactive components that demonstrate concepts:
 - **Code Examples**: 50+ practical examples
 - **Theory Content**: 10,000+ words of explanations
 
-## 🎯 **Learning Outcomes**
+##  **Learning Outcomes**
 
 After using this platform, learners will understand:
 
@@ -238,7 +238,7 @@ After using this platform, learners will understand:
 6. **Development Workflow**: TypeScript, linting, and tooling
 7. **Production Patterns**: Real-world application development
 
-## 🔄 **Getting Started**
+##  **Getting Started**
 
 1. **Install Dependencies**:
    ```bash

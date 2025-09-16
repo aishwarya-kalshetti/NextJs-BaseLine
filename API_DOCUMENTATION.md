@@ -1,17 +1,17 @@
 # API Documentation - NextJS Study Platform
 
-## 🌐 **API Endpoints Overview**
+##  **API Endpoints Overview**
 
 This platform includes working API endpoints to demonstrate Next.js API functionality. All endpoints are built using the App Router approach with TypeScript.
 
-## 📍 **Base URL**
+##  **Base URL**
 ```
 http://localhost:3000/api
 ```
 
 ---
 
-## 🔗 **API Endpoints**
+##  **API Endpoints**
 
 ### 1. **Hello API** - Basic API Demo
 
@@ -148,7 +148,7 @@ DELETE /api/users/123
 
 ---
 
-## 📊 **Mock Data**
+##  **Mock Data**
 
 ### **Available Users**
 The API includes the following mock users for testing:
@@ -161,7 +161,7 @@ The API includes the following mock users for testing:
 
 ---
 
-## 🧪 **Testing the APIs**
+##  **Testing the APIs**
 
 ### **Using the Interactive Demos**
 
@@ -217,7 +217,7 @@ console.log(userData);
 
 ---
 
-## 🔧 **API Implementation Details**
+##  **API Implementation Details**
 
 ### **File Structure**
 ```
